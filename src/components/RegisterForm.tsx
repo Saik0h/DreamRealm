@@ -1,9 +1,28 @@
+import Button from "./ui/Button"
+import Form from "./ui/Form"
+import FormText from "./ui/FormText"
+import Input from "./ui/Input"
+
 const RegisterForm = () => {
   return (
-    <div className="p-8 m-auto flex flex-col items-center justify-center min-h-screen bg-gradient-to-b from-purple-900 to-blue-900 text-white">
-      <h1 className="text-3xl font-bold">Create an Account</h1>
-      <p className="mt-4 text-lg">Join us and start your journey into the world of dreams.</p>
-    </div>
+    <Form>
+      <h1>Register</h1>
+      <FormText label="Username">
+        <Input type="text" id="username" name="username" required />
+      </FormText>
+
+      <FormText label="Email">
+        <Input type="email" id="email" name="email" required />
+      </FormText>
+
+      <FormText label="Password">
+        <Input type="password" id="password" name="password" required />
+      </FormText>
+
+      <Button variant="secondary">
+        Register
+      </Button>
+    </Form>
   )
 }
 
